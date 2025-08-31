@@ -1,0 +1,127 @@
+valuation_request:
+  meta:
+    prepared_by: "[Your Name/Role]"
+    firm: "[RealtiesNZ or Entity]"
+    valuation_date: "YYYY-MM-DD"
+    report_purpose: [Investor, Mortgage, Insurance/Replacement Cost, Development, Financial Reporting]
+    jurisdiction: "New Zealand"
+    standards: [IVS 2022, NZIV/VRB Guidance, RICS Red Book]
+
+  property_identification:
+    address: "[Street, Suburb, City]"
+    council_region: "[Council/TA]"
+    valuation_number: "[Council Valuation # if known]"
+    legal_description: "[Lot/DP/Part]"
+    certificate_of_title: "[CT #]"
+    title_annexures:
+      - "[Easement/Encumbrance 1]"
+      - "[Easement/Encumbrance 2]"
+
+  land:
+    land_area_sqm: 0
+    topography: "[level/sloping/irregular]"
+    services: [power, water, wastewater, stormwater, gas, fibre]
+    environmental_notes: "[contamination/flood/overland flow/none known]"
+
+  planning:
+    zoning_name: "[Zone Name per District Plan]"
+    zone_overlays:
+      - "[Overlay/Precinct if any]"
+    permitted_uses: "[summary]"
+    resource_consents:
+      existing: "[consent refs if any]"
+      assumptions: "[special or significant assumptions]"
+
+  improvements:
+    property_type: "[office/retail/industrial/mixed-use/rural/medical hub]"
+    building_area_sqm: 0
+    year_built: "[YYYY or range]"
+    construction: {
+      roof: "[material]", walls: "[material]", structure: "[steel/timber/concrete]", foundations: "[slab/piles]"
+    }
+    condition: "[excellent/good/average/poor]"
+    refurbishments:
+      - year: "[YYYY]"
+        scope: "[works]"
+    car_parks:
+      on_site: 0
+      covered: 0
+
+  occupancy:
+    summary: "[owner-occupied/tenanted/mixed]"
+    leases:
+      - tenant: "[Tenant A]"
+        area_sqm: 0
+        annual_rent: 0
+        rent_per_sqm: 0
+        lease_term_years: 0
+        commencement: "YYYY-MM-DD"
+        expiry: "YYYY-MM-DD"
+        reviews: "[e.g., CPI + market, annual 3%]"
+        opex_recovery: "[net/gross/specify items]"
+    vacancy_rate_pct: 0
+    other_income:
+      - source: "[carparks/boardroom/day rooms/signage]"
+        annual_amount: 0
+
+  income_expenses:
+    gross_income_pa: 0
+    operating_expenses_pa: 0
+    opex_breakdown:
+      - item: "[rates/insurance/repairs]"
+        amount: 0
+    structural_capex_allowance_pa: 0
+
+  market_evidence:
+    cap_rate_range_pct: { low: 0, high: 0, source: "[CBRE/Colliers/Bayleys/CoreLogic]" }
+    rental_comparables:
+      - address: "[Comp 1 Address]"
+        building_type: "[type]"
+        rent_per_sqm: 0
+        date: "YYYY-MM"
+        notes: "[fitout/term/conditions]"
+    sales_comparables:
+      - address: "[Comp Sale 1]"
+        sale_price: 0
+        date: "YYYY-MM"
+        land_area_sqm: 0
+        building_area_sqm: 0
+        yield_pct: 0
+        notes: "[arm’s length/conditions]"
+
+  replacement_cost:
+    method: "[Rawlinsons/QS estimate]"
+    building_cost_per_sqm: 0
+    external_works_allowance: 0
+    professional_fees_pct: 10
+    contingency_pct: 5
+    depreciation_life_years: 0
+    effective_age_years: 0
+
+  macro:
+    ocr_pct: 0
+    cpi_annual_pct: 0
+    gdp_growth_annual_pct: 0
+    unemployment_pct: 0
+    migration_trend_note: "[inflow/outflow]"
+    sources:
+      - "RBNZ"
+      - "Stats NZ"
+      - "REINZ/CoreLogic market commentary"
+
+  scenario_settings:
+    valuation_bases: [As Is, As If Complete]
+    methods: [Income_Capitalisation, DCF, Comparable_Sales, Replacement_Cost]
+    discount_rate_dcf_pct: 0
+    terminal_yield_pct: 0
+    growth_rent_pct: 0
+    growth_opex_pct: 0
+    analysis_horizon_years: 10
+
+  mortgage_module:
+    lvr_target_pct: 0
+    conservative_cap_rate_pct: 0
+
+  insurance_module:
+    include_reinstatement_estimate: true
+    inflation_adjustment_pct: 0
